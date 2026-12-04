@@ -22,26 +22,26 @@ I prefer learning by building, experimenting and breaking things.
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/FEATURED_PROJECT-15121c?style=for-the-badge&logo=github&logoColor=b6a4e0" />
+
 ### Gentuix
 
-A graphical installer for Gentoo Linux, focused on making the installation process more accessible without taking away control from the user.
+A graphical installer for Gentoo Linux, built to make the installation process more accessible while keeping the flexibility and control Gentoo is known for.
 
 <a href="https://github.com/vpui/Gentuix">
   <img src="https://img.shields.io/badge/Open_Repository-1c1826?style=for-the-badge&logo=github&logoColor=b6a4e0" />
 </a>
 <a href="https://github.com/vpui/Gentuix/issues">
-  <img src="https://img.shields.io/badge/Issues-1c1826?style=for-the-badge&logo=github&logoColor=b6a4e0" />
+  <img src="https://img.shields.io/badge/View_Issues-1c1826?style=for-the-badge&logo=github&logoColor=b6a4e0" />
 </a>
 
-<br>
+<br><br>
 
 <img src="https://img.shields.io/badge/Status-In_development-7561a8?style=flat-square&labelColor=1c1826" />
 <img src="https://img.shields.io/github/languages/top/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826" />
 <img src="https://img.shields.io/github/last-commit/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826" />
-<img src="https://img.shields.io/github/stars/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826&logo=github" />
 
 </div>
-
 ## Interests
 
 - Linux & operating systems
