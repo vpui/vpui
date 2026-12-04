@@ -1,51 +1,68 @@
+
 <div align="center">
 
-# vpui
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:15121c,100:7561a8&height=220&section=header&text=vpui&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=Linux%20%2F%20Systems%20%2F%20Open%20Source&descSize=15&descAlignY=58"/>
 
-Linux · Systems Programming · Infrastructure
+[![C](https://img.shields.io/badge/C-1c1826?style=for-the-badge&logo=c&logoColor=b6a4e0)](#)
+[![Linux](https://img.shields.io/badge/Linux-1c1826?style=for-the-badge&logo=linux&logoColor=b6a4e0)](#)
+[![Gentoo](https://img.shields.io/badge/Gentoo-1c1826?style=for-the-badge&logo=gentoo&logoColor=b6a4e0)](#)
+[![Bash](https://img.shields.io/badge/Bash-1c1826?style=for-the-badge&logo=gnubash&logoColor=b6a4e0)](#)
 
-![C](https://img.shields.io/badge/C-242424?style=flat-square&logo=c&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-242424?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-242424?style=flat-square&logo=gnubash&logoColor=white)
-![Gentoo](https://img.shields.io/badge/Gentoo-242424?style=flat-square&logo=gentoo&logoColor=white)
+</div>
+
+## About me
+
+I enjoy building things, exploring Linux and figuring out how software works behind the scenes.
+
+I'm currently developing **Gentuix**, a graphical installer for Gentoo Linux. Most of my interests revolve around operating systems, low-level programming, infrastructure and cybersecurity.
+
+I prefer learning by building, experimenting and breaking things.
+
+## Current project
+
+<a href="https://github.com/vpui/Gentuix">
+  <img align="right" src="https://img.shields.io/github/stars/vpui/Gentuix?style=flat-square&color=9b87ce&labelColor=1c1826&logo=github"/>
+</a>
+
+### [Gentuix](https://github.com/vpui/Gentuix)
+
+A graphical installer for Gentoo Linux, focused on making the installation process more accessible without taking away control from the user.
+
+![Status](https://img.shields.io/badge/Status-In_development-7561a8?style=flat-square&labelColor=1c1826)
+![Language](https://img.shields.io/github/languages/top/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826)
+![Last commit](https://img.shields.io/github/last-commit/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826)
+
+[Repository](https://github.com/vpui/Gentuix) · [Issues](https://github.com/vpui/Gentuix/issues)
+
+## Interests
+
+- Linux & operating systems
+- Low-level programming
+- Network & infrastructure engineering
+- Cybersecurity & privacy
+- Open-source development
+
+## GitHub activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vpui&bg_color=0d1117&color=b6a4e0&line=8b76be&point=d8ccf5&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vpui&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0&icon_color=8b76be"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vpui&layout=compact&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0"/>
 
 </div>
 
 ---
 
-### About
-
-I'm interested in operating systems, low-level software and 
-computer infrastructure, with a particular focus on Linux.
-
-I value simplicity, transparency and understanding how things
-work beneath the surface.
-
-### Current Project
-
-**Gentuix** · In development
-
-A graphical installer for Gentoo Linux, designed to simplify
-the installation process without compromising the control
-and flexibility of Gentoo itself.
-
-`Installation engine` `System configuration` `Desktop integration`
-
-### Technical Interests
-
-- Linux & Operating Systems
-- Low-level & Systems Programming
-- Network & Infrastructure Engineering
-- Cybersecurity & Privacy
-
----
-
 <div align="center">
 
-[YouTube](https://www.youtube.com/@zerozaufania)
-&nbsp;·&nbsp;
-[X / Twitter](https://x.com/sclxm)
-&nbsp;·&nbsp;
-[GitHub](https://github.com/vpui)
+[![YouTube](https://img.shields.io/badge/YouTube-1c1826?style=for-the-badge&logo=youtube&logoColor=b6a4e0)](https://www.youtube.com/@zerozaufania)
+[![X](https://img.shields.io/badge/X-1c1826?style=for-the-badge&logo=x&logoColor=b6a4e0)](https://x.com/sclxm)
+
+![Profile views](https://komarev.com/ghpvc/?username=vpui&color=7561a8&style=flat-square&label=Profile+views)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:15121c,100:7561a8&height=100&section=footer"/>
 
 </div>
