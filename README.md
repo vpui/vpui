@@ -20,19 +20,27 @@ I prefer learning by building, experimenting and breaking things.
 
 ## Current project
 
-<a href="https://github.com/vpui/Gentuix">
-  <img align="right" src="https://img.shields.io/github/stars/vpui/Gentuix?style=flat-square&color=9b87ce&labelColor=1c1826&logo=github"/>
-</a>
+<div align="center">
 
-### [Gentuix](https://github.com/vpui/Gentuix)
+### Gentuix
 
 A graphical installer for Gentoo Linux, focused on making the installation process more accessible without taking away control from the user.
 
-![Status](https://img.shields.io/badge/Status-In_development-7561a8?style=flat-square&labelColor=1c1826)
-![Language](https://img.shields.io/github/languages/top/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826)
-![Last commit](https://img.shields.io/github/last-commit/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826)
+<a href="https://github.com/vpui/Gentuix">
+  <img src="https://img.shields.io/badge/Open_Repository-1c1826?style=for-the-badge&logo=github&logoColor=b6a4e0" />
+</a>
+<a href="https://github.com/vpui/Gentuix/issues">
+  <img src="https://img.shields.io/badge/Issues-1c1826?style=for-the-badge&logo=github&logoColor=b6a4e0" />
+</a>
 
-[Repository](https://github.com/vpui/Gentuix) · [Issues](https://github.com/vpui/Gentuix/issues)
+<br>
+
+<img src="https://img.shields.io/badge/Status-In_development-7561a8?style=flat-square&labelColor=1c1826" />
+<img src="https://img.shields.io/github/languages/top/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826" />
+<img src="https://img.shields.io/github/last-commit/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826" />
+<img src="https://img.shields.io/github/stars/vpui/Gentuix?style=flat-square&color=7561a8&labelColor=1c1826&logo=github" />
+
+</div>
 
 ## Interests
 
