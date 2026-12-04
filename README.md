@@ -42,17 +42,19 @@ A graphical installer for Gentoo Linux, focused on making the installation proce
 - Cybersecurity & privacy
 - Open-source development
 
+
 ## GitHub activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vpui&bg_color=0d1117&color=b6a4e0&line=8b76be&point=d8ccf5&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vpui&bg_color=0d1117&color=b6a4e0&line=8b76be&point=d8ccf5&area=true&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vpui&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0&icon_color=8b76be"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=vpui&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0&icon_color=8b76be"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vpui&layout=compact&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vpui&layout=compact&hide_border=true&bg_color=0d1117&title_color=b6a4e0&text_color=c9c5d0"/>
 
 </div>
+
 
 ---
 
