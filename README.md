@@ -2,40 +2,50 @@
 
 # vpui
 
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-black?style=flat)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+Linux · Systems Programming · Infrastructure
 
-Poland
+![C](https://img.shields.io/badge/C-242424?style=flat-square&logo=c&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-242424?style=flat-square&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-242424?style=flat-square&logo=gnubash&logoColor=white)
+![Gentoo](https://img.shields.io/badge/Gentoo-242424?style=flat-square&logo=gentoo&logoColor=white)
 
 </div>
 
 ---
 
-I'm interested in **cybersecurity, low-level programming and computer systems**.
+### About
 
-I'm currently learning **C** and developing my understanding of how software and operating systems work. I'm particularly interested in **offensive security, penetration testing and vulnerability research**.
+I'm interested in operating systems, low-level software and 
+computer infrastructure, with a particular focus on Linux.
 
-I like understanding things from the inside rather than treating them as black boxes.
+I value simplicity, transparency and understanding how things
+work beneath the surface.
 
-Outside of programming and security, I spend a lot of time exploring technology, privacy and different operating systems.
+### Current Project
 
----
+**Gentuix** · In development
 
-## Skills
+A graphical installer for Gentoo Linux, designed to simplify
+the installation process without compromising the control
+and flexibility of Gentoo itself.
 
-C · Linux · Bash · Reverse Engineering · Penetration Testing 
+`Installation engine` `System configuration` `Desktop integration`
 
----
+### Technical Interests
 
-## Statistics
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vpui&show_icons=true&theme=transparent&hide_border=true)](https://github.com/vpui)
+- Linux & Operating Systems
+- Low-level & Systems Programming
+- Network & Infrastructure Engineering
+- Cybersecurity & Privacy
 
 ---
 
 <div align="center">
 
-[YouTube](https://www.youtube.com/@zerozaufania) · [X](https://x.com/sclxm)
+[YouTube](https://www.youtube.com/@zerozaufania)
+&nbsp;·&nbsp;
+[X / Twitter](https://x.com/sclxm)
+&nbsp;·&nbsp;
+[GitHub](https://github.com/vpui)
 
 </div>
