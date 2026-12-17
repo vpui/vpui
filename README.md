@@ -1,15 +1,15 @@
-![vpui — still compiling...](https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,44:101010,60:363636,61:0A0A0A,72:666666,73:101010,80:9C9C9C,81:111111,86:BEBEBE,87:121212,91:DEDEDE,92:121212,95:F2F2F2,96:101010,98:FFFFFF,99:101010,100:FFFFFF&height=216&text=vpui&fontColor=F4F3EE&fontSize=100&fontAlign=17&fontAlignY=39&desc=still%20compiling...&descSize=24&descAlign=15&descAlignY=76)
+![vpui](./vpui.png)
 
 <p align="center">
-  <a href="https://www.youtube.com/@vpui00"><img width="71" src="https://img.shields.io/badge/@vpui00-1b1b1b?style=flat-square&logo=youtube&logoColor=white" alt="YouTube @vpui00"></a>
-  <a href="https://www.tiktok.com/@.vpuii"><img width="64" src="https://img.shields.io/badge/@.vpuii-1b1b1b?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok @.vpuii"></a>
-  <a href="https://x.com/vpuiii"><img width="64" src="https://img.shields.io/badge/@vpuiii-1b1b1b?style=flat-square&logo=x&logoColor=white" alt="X @vpuiii"></a>
-  <a href="https://www.reddit.com/user/vpuii/"><img width="62" src="https://img.shields.io/badge/u%2Fvpuii-1b1b1b?style=flat-square&logo=reddit&logoColor=white" alt="Reddit u/vpuii"></a>
+  <a href="https://www.youtube.com/@vpui00"><img width="71" src="https://img.shields.io/badge/@vpui00-1b1b1b?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@.vpuii"><img width="64" src="https://img.shields.io/badge/@.vpuii-1b1b1b?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://x.com/vpuiii"><img width="64" src="https://img.shields.io/badge/@vpuiii-1b1b1b?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://www.reddit.com/user/vpuii/"><img width="62" src="https://img.shields.io/badge/u%2Fvpuii-1b1b1b?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"></a>
 </p>
 
 ## About me
 
-I’m **vpui**. I build Linux tools in C and Bash. I’m into low-level programming, networking, and everything that happens between power-on and the first login prompt.
+I’m **vpui**. I build Linux tools in C and Bash. I’m interested in low-level programming, networking, and everything that happens between power-on and the first login prompt.
 
 <p>
   <img width="43" src="https://img.shields.io/badge/C-1b1b1b?style=for-the-badge&logo=c&logoColor=F4F3EE" alt="C">
@@ -20,16 +20,45 @@ I’m **vpui**. I build Linux tools in C and Bash. I’m into low-level programm
 
 ## Gentuix &nbsp; ![In development](https://img.shields.io/badge/In_development-333333?style=flat-square)
 
-I’m building a **graphical installer for Gentoo Linux** in C with GTK 3. It automates the setup steps I keep repeating while letting you choose a desktop, configure Portage, and review the disk layout.
+I wanted to keep Gentoo’s flexibility without typing the same commands every time I set up a VM.
 
-After a test install from Gentoo LiveGUI, I ejected the ISO, rebooted the VM, and logged into **Hyprland**.
+So I’m building **Gentuix**, a graphical installer for Gentoo Linux written in C with GTK 3. You can pick a desktop, configure Portage, and review the disk layout before installation. Save your choices as a JSON file and you can reuse them on the next install.
 
-For now, please test Gentuix in a VM with a disposable disk.
+For now, please test Gentuix only in a VM with a disposable disk.
 
-[![Source](https://img.shields.io/badge/Source-F4F3EE?style=for-the-badge&logo=github&logoColor=111111)](https://github.com/vpui/Gentuix)
+[![Source](https://img.shields.io/badge/Source-FAFAFA?style=for-the-badge&logo=github&logoColor=0A0A0A)](https://github.com/vpui/Gentuix)
 [![Releases](https://img.shields.io/badge/Releases-232323?style=for-the-badge)](https://github.com/vpui/Gentuix/releases)
 [![Issues](https://img.shields.io/badge/Issues-232323?style=for-the-badge)](https://github.com/vpui/Gentuix/issues)
 
-## Recent activity
+## Test notes
 
-![GitHub contributions over the past month](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vpui&bg_color=101010&color=c8c8c8&line=ffffff&point=ffffff&area=true&area_color=aaaaaa&hide_border=true&hide_title=true&height=220&radius=0)
+<details>
+<summary><b>What if I swap the drives?</b></summary>
+
+In QEMU, I selected an empty 64 GiB drive and swapped it for one holding 14 test photos. Both drives reported the same model and appeared as `/dev/sda`.
+
+Gentuix caught the change during review and blocked the installation. I checked the SHA-256 hashes afterwards. All 14 photos were unchanged.
+
+</details>
+
+<details>
+<summary><b>A GUI on Gentoo Minimal?</b></summary>
+
+Yes. In a diskless VirtualBox VM, Gentuix downloaded about 114 MiB from Gentoo mirrors and started the graphical wizard with just the Minimal ISO attached. This test covered startup only.
+
+[How it works (in Polish)](https://github.com/vpui/Gentuix/blob/main/docs/minimal-compact.md)
+
+</details>
+
+<details>
+<summary><b>Will it boot without the ISO?</b></summary>
+
+I installed Gentoo from LiveGUI in an amd64 VirtualBox VM with UEFI, systemd, and ext4. After I ejected the ISO and rebooted, I logged into Hyprland through SDDM.
+
+[View the tested configuration](https://github.com/vpui/Gentuix#what-works-today)
+
+</details>
+
+## GitHub activity
+
+![GitHub contributions](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vpui&bg_color=060606&color=c8c8c8&line=ffffff&point=ffffff&area=true&area_color=aaaaaa&hide_border=true&hide_title=true&height=240&radius=0)
